@@ -1,0 +1,8 @@
+temperature+int(input("enter temperature:"))
+
+if temperature>35:
+print("ai suggestion:drink more water")
+elif temperature>20:
+print("al suggestion:weather is comfortable")
+else:
+print(" ai suggestion: wear warm cloths")
